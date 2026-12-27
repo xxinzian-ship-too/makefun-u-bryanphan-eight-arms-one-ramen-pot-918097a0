@@ -2,7 +2,6 @@
 
 import math
 
-from PIL import ImageDraw
 
 
 def steam_curl(draw, x, y, height=90, sway=14, colour=(255, 252, 246), width=7):
@@ -51,6 +50,7 @@ def scalloped_edge(draw, x0, x1, y, radius=16, colour=(214, 84, 92)):
 
 def add_kitchen_glow(image):
     """Warm glints and extra steam so the finished frame feels alive."""
+    from PIL import ImageDraw
     draw = ImageDraw.Draw(image)
     steam_row(draw, (150, 520, 860), 800, height=64, sway=10, width=6)
     for cx, cy, r in ((120, 150, 14), (905, 120, 11), (700, 210, 9)):
